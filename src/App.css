@@ -1,0 +1,33 @@
+.nav {
+  background-color: aqua;
+  padding: 20px 20px;
+  border: 1px solid yellowgreen;
+}
+
+.nav a {
+  padding: 20px 20px;
+}
+
+.nav a.active {
+  gap: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+ul {
+  margin-left: 20px;
+  padding: 10px;
+  background-color: #f0f0f0;
+  list-style-type: none;
+  display: flex;
+  gap: 15px;
+}
+
+li {
+  color: #333;
+  font-size: 16px;
+}
+
+li a {
+  text-decoration: none;
+}
